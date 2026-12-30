@@ -2,7 +2,7 @@ FROM eclipse-temurin:21-jre
 
 WORKDIR /app
 
-COPY build/libs/spring-petclinic-4.0.0-SNAPSHOT.jar app.jar
+COPY spring-petclinic-4.0.0-SNAPSHOT.jar app.jar
 
 EXPOSE 8080
 
